@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**AMRITHAMEENA/AMRITHAMEENA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm AMRITHAMEENA 👋
 
-Here are some ideas to get you started:
+🎓 Electronics and Communication Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- 🌱 Currently learning  C++, Java and DSA.
+- 🔧 Interested in Embedded Systems and IoT.
+- 📡 Exploring LoRa and Wireless Communication.
+- 🔥 Working on an Early Forest Fire Detection System.
+
+## 🛠️ Technical Skills
+- Programming:  C++, Java
+- Hardware: ESP32, Arduino
+- Technologies: IoT, MQTT, LoRa
+- Tools: Arduino IDE, Node-RED
+
+## 🚀 Projects
+- Early Forest Fire Detection Using LoRa
+- ClearGate – AI-Powered Document Verification
+- College Course Management System
+
+## 🎯 Current Goals
+- Improve problem-solving skills.
+- Build practical electronics and IoT projects.
+
+
